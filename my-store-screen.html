@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Store - Carbon Vault-IQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./auth-screens.css" />
+</head>
+<body>
+  <main class="viewport">
+    <section class="screen my-store-screen" aria-label="My Store screen">
+      <header class="market-top">
+        <div class="safe-top market-safe-top">
+          <p class="safe-time">9:41</p>
+          <div class="status-icons" aria-hidden="true">
+            <i data-lucide="signal" class="status-icon"></i>
+            <i data-lucide="wifi" class="status-icon"></i>
+            <i data-lucide="battery-full" class="status-icon"></i>
+          </div>
+        </div>
+        <div class="market-head-row">
+          <p class="market-title">My Store</p>
+          <div class="wallet-pill">
+            <i data-lucide="wallet" class="wallet-icon" aria-hidden="true"></i>
+            <span>5,2250</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="store-stats">
+        <article class="stat-box stat-box-green">
+          <h3>1,250</h3>
+          <p>Available Credit</p>
+        </article>
+        <article class="stat-box stat-box-amber">
+          <h3>270</h3>
+          <p>Retired Credits</p>
+        </article>
+        <article class="stat-box stat-box-gray">
+          <h3>520</h3>
+          <p>Unallotted Credits</p>
+        </article>
+      </div>
+
+      <div class="store-tabs" role="tablist" aria-label="My Store tabs">
+        <button class="store-tab is-active" data-store-tab="credits" role="tab" aria-selected="true">My Credits</button>
+        <button class="store-tab" data-store-tab="certificates" role="tab" aria-selected="false">Certificates</button>
+      </div>
+
+      <div class="store-panels">
+        <div class="store-panel is-active" data-store-panel="credits">
+          <div class="store-grid-wrap">
+            <div class="store-grid">
+              <article class="store-card">
+                <div class="store-image-wrap">
+                  <img src="https://www.figma.com/api/mcp/asset/4614f752-88fa-426c-bf70-c241885b5b7b" alt="Lorem ipsum" />
+                  <button class="verify-badge" type="button" aria-label="Verified">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 3l7 3v6c0 5-3.4 8.4-7 9.8-3.6-1.4-7-4.8-7-9.8V6l7-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                      <path d="m9.2 12.2 1.9 1.9 3.7-3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+                  <div class="store-overlay">
+                    <p class="store-name">Lorem ipsum</p>
+                    <div class="market-divider"></div>
+                    <p class="store-credit-single">10,000 Credits</p>
+                  </div>
+                </div>
+                <div class="store-foot sold-pill">Sold</div>
+              </article>
+
+              <article class="store-card">
+                <div class="store-image-wrap">
+                  <img src="https://www.figma.com/api/mcp/asset/0795452d-6fb2-493c-b25d-af7e64470227" alt="Lorem ipsum" />
+                  <button class="verify-badge" type="button" aria-label="Verified">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 3l7 3v6c0 5-3.4 8.4-7 9.8-3.6-1.4-7-4.8-7-9.8V6l7-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                      <path d="m9.2 12.2 1.9 1.9 3.7-3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+                  <div class="store-overlay">
+                    <p class="store-name">Lorem ipsum</p>
+                    <div class="market-divider"></div>
+                    <p class="store-credit-single">10,000 Credits</p>
+                  </div>
+                </div>
+                <div class="store-foot sold-mixed">
+                  <p>6,500 Credits sold</p>
+                  <div class="store-foot-divider"></div>
+                  <span>3,500 Credits Remaining</span>
+                </div>
+              </article>
+
+              <article class="store-card">
+                <div class="store-image-wrap">
+                  <img src="https://www.figma.com/api/mcp/asset/fd866a44-8041-4049-808c-0039e2699df8" alt="Lorem ipsum" />
+                  <button class="verify-badge" type="button" aria-label="Verified">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 3l7 3v6c0 5-3.4 8.4-7 9.8-3.6-1.4-7-4.8-7-9.8V6l7-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                      <path d="m9.2 12.2 1.9 1.9 3.7-3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+                  <div class="store-overlay">
+                    <p class="store-name">Lorem ipsum</p>
+                    <div class="market-divider"></div>
+                    <p class="store-credit-single">10,000 Credits</p>
+                  </div>
+                </div>
+                <div class="store-foot sold-mixed">
+                  <p>6,500 Credits sold</p>
+                  <div class="store-foot-divider"></div>
+                  <span>3,500 Credits Remaining</span>
+                </div>
+              </article>
+
+              <article class="store-card">
+                <div class="store-image-wrap">
+                  <img src="https://www.figma.com/api/mcp/asset/0a36ee01-519a-486c-9835-b9f5550e9b76" alt="Lorem ipsum" />
+                  <button class="verify-badge" type="button" aria-label="Verified">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 3l7 3v6c0 5-3.4 8.4-7 9.8-3.6-1.4-7-4.8-7-9.8V6l7-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                      <path d="m9.2 12.2 1.9 1.9 3.7-3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+                  <div class="store-overlay">
+                    <p class="store-name">Lorem ipsum</p>
+                    <div class="market-divider"></div>
+                    <p class="store-credit-single">10,000 Credits</p>
+                  </div>
+                </div>
+                <div class="store-foot sold-pill">Sold</div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="store-panel" data-store-panel="certificates">
+          <div class="store-grid-wrap">
+            <div class="store-grid">
+              <article class="store-card">
+                <div class="store-image-wrap">
+                  <img src="https://www.figma.com/api/mcp/asset/fbe688ff-063e-446d-841f-8b92003cc952" alt="Lorem ipsum" />
+                  <button class="verify-badge" type="button" aria-label="Verified">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 3l7 3v6c0 5-3.4 8.4-7 9.8-3.6-1.4-7-4.8-7-9.8V6l7-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                      <path d="m9.2 12.2 1.9 1.9 3.7-3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+                  <div class="store-overlay">
+                    <p class="store-name">Lorem ipsum</p>
+                    <div class="market-divider"></div>
+                    <p class="store-credit-single store-credit-retired"><strong>1,000</strong><span> Credits Retired</span></p>
+                  </div>
+                </div>
+                <button class="certificate-btn" type="button">Certificate <img class="certificate-icon" src="https://www.figma.com/api/mcp/asset/de73e3af-733a-47ab-8eab-73e3f97e30db" alt="" /></button>
+              </article>
+
+              <article class="store-card">
+                <div class="store-image-wrap">
+                  <img src="https://www.figma.com/api/mcp/asset/da7f1156-9aa5-4205-9708-fc5a3a4c4e8f" alt="Lorem ipsum" />
+                  <button class="verify-badge" type="button" aria-label="Verified">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 3l7 3v6c0 5-3.4 8.4-7 9.8-3.6-1.4-7-4.8-7-9.8V6l7-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                      <path d="m9.2 12.2 1.9 1.9 3.7-3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+                  <div class="store-overlay">
+                    <p class="store-name">Lorem ipsum</p>
+                    <div class="market-divider"></div>
+                    <p class="store-credit-single store-credit-retired"><strong>1,000</strong><span> Credits Retired</span></p>
+                  </div>
+                </div>
+                <button class="certificate-btn" type="button">Certificate <img class="certificate-icon" src="https://www.figma.com/api/mcp/asset/de73e3af-733a-47ab-8eab-73e3f97e30db" alt="" /></button>
+              </article>
+
+              <article class="store-card">
+                <div class="store-image-wrap">
+                  <img src="https://www.figma.com/api/mcp/asset/420fb429-a10b-4151-b196-da47c47b7598" alt="Lorem ipsum" />
+                  <button class="verify-badge" type="button" aria-label="Verified">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 3l7 3v6c0 5-3.4 8.4-7 9.8-3.6-1.4-7-4.8-7-9.8V6l7-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                      <path d="m9.2 12.2 1.9 1.9 3.7-3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+                  <div class="store-overlay">
+                    <p class="store-name">Lorem ipsum</p>
+                    <div class="market-divider"></div>
+                    <p class="store-credit-single store-credit-retired"><strong>1,000</strong><span> Credits Retired</span></p>
+                  </div>
+                </div>
+                <button class="certificate-btn" type="button">Certificate <img class="certificate-icon" src="https://www.figma.com/api/mcp/asset/de73e3af-733a-47ab-8eab-73e3f97e30db" alt="" /></button>
+              </article>
+
+              <article class="store-card">
+                <div class="store-image-wrap">
+                  <img src="https://www.figma.com/api/mcp/asset/8dd40362-29ab-4c24-83de-2d0b5f80551d" alt="Lorem ipsum" />
+                  <button class="verify-badge" type="button" aria-label="Verified">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 3l7 3v6c0 5-3.4 8.4-7 9.8-3.6-1.4-7-4.8-7-9.8V6l7-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                      <path d="m9.2 12.2 1.9 1.9 3.7-3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+                  <div class="store-overlay">
+                    <p class="store-name">Lorem ipsum</p>
+                    <div class="market-divider"></div>
+                    <p class="store-credit-single store-credit-retired"><strong>1,000</strong><span> Credits Retired</span></p>
+                  </div>
+                </div>
+                <button class="certificate-btn" type="button">Certificate <img class="certificate-icon" src="https://www.figma.com/api/mcp/asset/de73e3af-733a-47ab-8eab-73e3f97e30db" alt="" /></button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="market-footer">
+        <button class="nav-item" type="button" onclick="window.location.href='marketplace-screen.html'">
+          <i data-lucide="monitor"></i>
+          <span>Marketplace</span>
+        </button>
+        <button class="nav-item is-active" type="button">
+          <span class="nav-icon-circle"><i data-lucide="shopping-bag"></i></span>
+          <span>My Store</span>
+        </button>
+        <button class="nav-item" type="button" onclick="window.location.href='accounts-screen.html'">
+          <i data-lucide="circle-user-round"></i>
+          <span>Accounts</span>
+        </button>
+      </footer>
+
+      <div class="home-indicator market-home-indicator" aria-hidden="true"></div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./auth-screens.js"></script>
+</body>
+</html>

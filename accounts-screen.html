@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accounts - Carbon Vault-IQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./auth-screens.css" />
+</head>
+<body>
+  <main class="viewport">
+    <section class="screen accounts-screen" aria-label="Accounts screen">
+      <header class="market-top">
+        <div class="safe-top market-safe-top">
+          <p class="safe-time">9:41</p>
+          <div class="status-icons" aria-hidden="true">
+            <i data-lucide="signal" class="status-icon"></i>
+            <i data-lucide="wifi" class="status-icon"></i>
+            <i data-lucide="battery-full" class="status-icon"></i>
+          </div>
+        </div>
+        <div class="market-head-row">
+          <p class="market-title">Accounts</p>
+        </div>
+      </header>
+
+      <div class="accounts-list-card">
+        <a class="account-row" href="my-profile-screen.html">
+          <i data-lucide="circle-user-round"></i><span>My Profile</span>
+        </a>
+        <a class="account-row" href="contact-us-screen.html">
+          <i data-lucide="headset"></i><span>Contact Us</span>
+        </a>
+        <a class="account-row" href="about-us-screen.html">
+          <i data-lucide="square-user-round"></i><span>About Us</span>
+        </a>
+        <a class="account-row" href="faq-screen.html">
+          <i data-lucide="circle-help"></i><span>FAQ</span>
+        </a>
+        <a class="account-row" href="terms-conditions-screen.html">
+          <i data-lucide="scroll-text"></i><span>Terms & Conditions</span>
+        </a>
+        <a class="account-row" href="privacy-policy-screen.html">
+          <i data-lucide="notepad-text"></i><span>Privacy Policy</span>
+        </a>
+        <a class="account-row" href="login-screen.html">
+          <i data-lucide="log-out"></i><span>Logout</span>
+        </a>
+      </div>
+
+      <footer class="market-footer">
+        <button class="nav-item" type="button" onclick="window.location.href='marketplace-screen.html'">
+          <i data-lucide="monitor"></i>
+          <span>Marketplace</span>
+        </button>
+        <button class="nav-item" type="button" onclick="window.location.href='my-store-screen.html'">
+          <i data-lucide="shopping-bag"></i>
+          <span>My Store</span>
+        </button>
+        <button class="nav-item is-active" type="button">
+          <span class="nav-icon-circle"><i data-lucide="circle-user-round"></i></span>
+          <span>Accounts</span>
+        </button>
+      </footer>
+
+      <div class="home-indicator market-home-indicator" aria-hidden="true"></div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./auth-screens.js"></script>
+</body>
+</html>

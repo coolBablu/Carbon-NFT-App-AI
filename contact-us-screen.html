@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Carbon Vault-IQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./auth-screens.css" />
+</head>
+<body>
+  <main class="viewport">
+    <section class="screen account-detail-screen contact-page" aria-label="Contact us screen">
+      <header class="market-top">
+        <div class="safe-top market-safe-top">
+          <p class="safe-time">9:41</p>
+          <div class="status-icons" aria-hidden="true">
+            <i data-lucide="signal" class="status-icon"></i>
+            <i data-lucide="wifi" class="status-icon"></i>
+            <i data-lucide="battery-full" class="status-icon"></i>
+          </div>
+        </div>
+        <div class="detail-head-row">
+          <a href="accounts-screen.html" class="back-btn" aria-label="Back to accounts"><i data-lucide="arrow-left"></i></a>
+          <p class="detail-title">CONTACT US</p>
+        </div>
+      </header>
+
+      <p class="contact-intro">Any question or remarks?<br />Just write us a message!</p>
+
+      <form class="contact-form" data-auth-form data-form-type="contact" novalidate>
+        <label for="contact-name">Name</label>
+        <div class="contact-line-wrap" data-contact-name-wrap>
+          <input id="contact-name" class="contact-line-input" data-contact-name type="text" value="John Doe" />
+        </div>
+        <p class="contact-error" data-contact-name-error></p>
+
+        <label for="contact-email">Email</label>
+        <div class="contact-line-wrap" data-contact-email-wrap>
+          <input id="contact-email" class="contact-line-input" data-contact-email type="email" value="john.doe@gmail.com" />
+        </div>
+        <p class="contact-error" data-contact-email-error></p>
+
+        <label for="contact-phone">Phone Number</label>
+        <div class="contact-line-wrap" data-contact-phone-wrap>
+          <input id="contact-phone" class="contact-line-input" data-contact-phone type="tel" value="+1 0123456789" />
+        </div>
+        <p class="contact-error" data-contact-phone-error></p>
+
+        <label for="contact-message">Message</label>
+        <div class="contact-line-wrap contact-line-message-wrap" data-contact-message-wrap>
+          <textarea id="contact-message" class="contact-line-input contact-message-input" data-contact-message placeholder="Write your message here..."></textarea>
+        </div>
+        <p class="contact-error" data-contact-message-error></p>
+
+        <button type="submit" class="contact-submit" data-submit><span data-submit-text>Submit</span></button>
+      </form>
+
+      <div class="home-indicator detail-home-indicator" aria-hidden="true"></div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./auth-screens.js"></script>
+</body>
+</html>

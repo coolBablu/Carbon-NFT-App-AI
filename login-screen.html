@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Screen - Carbon Vault-IQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./auth-screens.css" />
+</head>
+<body>
+  <main class="viewport">
+    <section class="screen login-screen" aria-label="Login screen">
+      <img
+        class="screen-image"
+        src="https://www.figma.com/api/mcp/asset/b335dae6-2677-43ce-a4d5-7b54fe3c1bd3"
+        alt=""
+      />
+      <div class="screen-overlay" aria-hidden="true"></div>
+      <div class="bottom-sheet" aria-hidden="true"></div>
+
+      <header class="safe-top">
+        <p class="safe-time">9:41</p>
+        <img
+          class="safe-icons"
+          src="https://www.figma.com/api/mcp/asset/9d1f7b3f-88bf-4287-a8fb-0e1ddec7d437"
+          alt=""
+        />
+      </header>
+
+      <a href="splash-screen.html" aria-label="Go to splash screen">
+        <div class="logo-badge" aria-hidden="true">
+          <img src="https://www.figma.com/api/mcp/asset/707a492d-8408-4a2b-8644-db9cb9cccbcb" alt="" />
+        </div>
+        <div class="logo-cutout" aria-hidden="true">
+          <img src="https://www.figma.com/api/mcp/asset/68108257-e043-45b8-96ba-48242c65dc33" alt="" />
+        </div>
+        <img
+          class="brand-image"
+          src="https://www.figma.com/api/mcp/asset/40e58479-ade4-4c70-b972-7de53facdc11"
+          alt="Carbon Vault-IQ"
+        />
+      </a>
+
+      <h2 class="welcome">Welcome back</h2>
+
+      <form class="form-block" aria-label="Sign in form" data-auth-form data-form-type="login">
+        <p class="label">Email Address</p>
+        <div class="field">
+          <div class="input" data-email-wrap>
+            <i class="icon-left" data-lucide="mail" aria-hidden="true"></i>
+            <input class="input-control" data-email type="email" placeholder="Enter your email" />
+          </div>
+          <p class="helper" data-email-error></p>
+        </div>
+
+        <div class="password-wrap">
+          <p class="label">Password</p>
+          <div class="field">
+            <div class="input password" data-password-wrap>
+              <i class="icon-left" data-lucide="lock" aria-hidden="true"></i>
+              <input class="input-control password" data-password type="password" placeholder="********" />
+              <i class="icon-right" data-lucide="eye" aria-hidden="true" data-toggle-password></i>
+            </div>
+            <p class="helper" data-password-error></p>
+          </div>
+        </div>
+
+        <p class="forgot"><a href="forgot-password-screen.html">Forgot password?</a></p>
+        <button class="sign-in" data-submit type="submit">
+          <span class="button-content">
+            <span data-submit-text>Sign In</span>
+            <span class="button-spinner" aria-hidden="true"></span>
+          </span>
+        </button>
+      </form>
+
+      <p class="signup-bottom">Don’t have an account? <a href="signup-screen.html">Sign Up</a></p>
+      <div class="home-indicator" aria-hidden="true"></div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./auth-screens.js"></script>
+</body>
+</html>

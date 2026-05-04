@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile - Carbon Vault-IQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./auth-screens.css" />
+</head>
+<body>
+  <main class="viewport">
+    <section class="screen account-detail-screen profile-page" aria-label="My profile screen">
+      <header class="market-top">
+        <div class="safe-top market-safe-top">
+          <p class="safe-time">9:41</p>
+          <div class="status-icons" aria-hidden="true">
+            <i data-lucide="signal" class="status-icon"></i>
+            <i data-lucide="wifi" class="status-icon"></i>
+            <i data-lucide="battery-full" class="status-icon"></i>
+          </div>
+        </div>
+        <div class="detail-head-row">
+          <a href="accounts-screen.html" class="back-btn" aria-label="Back to accounts"><i data-lucide="arrow-left"></i></a>
+          <p class="detail-title">MY PROFILE</p>
+        </div>
+      </header>
+
+      <div class="profile-avatar"><i data-lucide="circle-user-round"></i></div>
+
+      <form class="profile-form" aria-label="Profile form">
+        <label>Name</label>
+        <div class="profile-field"><i data-lucide="user-round"></i><span>John Deo</span></div>
+        <label>Email</label>
+        <div class="profile-field"><i data-lucide="mail"></i><span>john.deo@example.com</span></div>
+        <label>Phone</label>
+        <div class="profile-field"><i data-lucide="phone"></i><span>+91 9876543210</span></div>
+        <label>Wallet Address</label>
+        <div class="profile-field"><i data-lucide="wallet"></i><span>0214587WPTdOe00</span></div>
+        <button type="button" class="profile-submit">Update Profile</button>
+      </form>
+
+      <div class="home-indicator detail-home-indicator" aria-hidden="true"></div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./auth-screens.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Check Your Email - Carbon Vault-IQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./auth-screens.css" />
+</head>
+<body>
+  <main class="viewport">
+    <section class="screen top-brand-small check-email-screen" aria-label="Check your email screen">
+      <img class="screen-image" src="https://www.figma.com/api/mcp/asset/ad3bb238-589e-45df-9b2a-ae3339fee47f" alt="" />
+      <div class="screen-overlay" aria-hidden="true"></div>
+      <div class="bottom-sheet" aria-hidden="true"></div>
+
+      <header class="safe-top">
+        <p class="safe-time">9:41</p>
+        <img class="safe-icons" src="https://www.figma.com/api/mcp/asset/b830fec9-1481-4a98-be9e-93714fa35fa5" alt="" />
+      </header>
+
+      <a href="splash-screen.html" aria-label="Go to splash screen">
+        <div class="logo-badge" aria-hidden="true">
+          <img src="https://www.figma.com/api/mcp/asset/dbf4f5cd-68e9-49aa-b12d-46210ddc5f33" alt="" />
+        </div>
+        <div class="logo-cutout" aria-hidden="true">
+          <img src="https://www.figma.com/api/mcp/asset/1a6e08ce-1f29-4277-bac0-97d0e34a4d45" alt="" />
+        </div>
+        <img class="brand-image" src="https://www.figma.com/api/mcp/asset/31a8bb19-bdad-4d62-9a65-18743495467a" alt="Carbon Vault-IQ" />
+      </a>
+
+      <div class="form-block check-email-flow" aria-label="Check email information">
+        <div class="hero-icon check-email-icon" aria-hidden="true">
+          <i data-lucide="mail-check"></i>
+        </div>
+        <h2 class="screen-title">Check Your Email</h2>
+        <p class="screen-subtitle check-email-text">
+          We have sent a password reset link to<br />
+          <span data-email-value>your email address</span>
+        </p>
+        <button class="sign-in check-email-button" type="button" onclick="window.location.href='login-screen.html'">
+          Back to Sign In
+        </button>
+      </div>
+
+      <p class="signup-bottom">Didn’t get the email? <a href="forgot-password-screen.html">Resend</a></p>
+      <div class="home-indicator" aria-hidden="true"></div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./auth-screens.js"></script>
+</body>
+</html>

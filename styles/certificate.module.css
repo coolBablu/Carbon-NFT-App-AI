@@ -1,0 +1,385 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 28px 18px;
+  background: radial-gradient(circle at top, #ecf5ee 0%, #e1ebe3 45%, #d4dfd7 100%);
+}
+
+.certificateShell {
+  width: min(100%, 900px);
+  aspect-ratio: 1054 / 1492;
+  border-radius: 20px;
+  border: 8px solid #1f3d2b;
+  background: linear-gradient(180deg, #f8fcf8 0%, #f2f7f3 100%);
+  box-shadow: 0 24px 56px rgba(31, 61, 43, 0.22);
+  padding: 14px;
+  break-inside: avoid-page;
+  page-break-inside: avoid;
+}
+
+.innerFrame {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #88a494;
+  border-radius: 14px;
+  padding: clamp(1rem, 1.9vw, 1.5rem);
+  background:
+    radial-gradient(130% 60% at 50% 0%, rgba(86, 133, 101, 0.1), transparent 55%),
+    radial-gradient(100% 30% at 50% 100%, rgba(97, 144, 111, 0.15), transparent 70%),
+    radial-gradient(120% 60% at 50% 100%, rgba(78, 122, 96, 0.08), transparent 55%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(240, 248, 242, 0.95));
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: clamp(0.9rem, 2vw, 1.3rem);
+}
+
+.brandMark {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: #eff6f1;
+  border: 1px solid #c9ddd0;
+  display: grid;
+  place-items: center;
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+}
+
+.brandName {
+  margin: 0;
+  color: #1f3d2b;
+  font-size: clamp(1.05rem, 2.1vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: 0.012em;
+}
+
+.titleSection {
+  text-align: center;
+  margin: 0 auto clamp(0.95rem, 1.7vw, 1.25rem);
+  max-width: 760px;
+}
+
+.title {
+  margin: 0;
+  display: grid;
+  gap: 0.08em;
+  font-size: clamp(1.65rem, 4.5vw, 3rem);
+  line-height: 1;
+  color: #1f3d2b;
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+}
+
+.title span {
+  display: block;
+}
+
+.titleDivider {
+  width: min(430px, 62%);
+  margin: clamp(0.4rem, 1vw, 0.75rem) auto clamp(0.48rem, 1.2vw, 0.82rem);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #3f6b57;
+}
+
+.titleDivider::before,
+.titleDivider::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: #d1e0d7;
+}
+
+.titleDivider svg {
+  width: 1rem;
+  height: 1rem;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.subtitle {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.028em;
+  font-size: clamp(0.66rem, 1.2vw, 0.84rem);
+  line-height: 1.5;
+  color: #4b6a59;
+}
+
+.infoTable {
+  border: 2px solid #99b3a3;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: clamp(2.2rem, 5.2vw, 3rem) minmax(9.2rem, 1fr) minmax(0, 1.42fr);
+  align-items: center;
+  gap: clamp(0.45rem, 0.9vw, 0.8rem);
+  min-height: clamp(2.6rem, 5vw, 4rem);
+  padding: clamp(0.52rem, 1vw, 0.82rem) clamp(0.7rem, 1.6vw, 1rem);
+  border-bottom: 1px solid #d6e2db;
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+.icon {
+  width: 2rem;
+  height: 2rem;
+  color: #1f3d2b;
+  display: grid;
+  place-items: center;
+}
+
+.icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.labelGroup {
+  line-height: 1.18;
+}
+
+.label {
+  display: block;
+  color: #294837;
+  text-transform: uppercase;
+  font-size: clamp(0.66rem, 1.2vw, 0.82rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.subLabel {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: clamp(0.59rem, 0.98vw, 0.72rem);
+  color: #5b7868;
+}
+
+.value {
+  color: #324f40;
+  font-size: clamp(0.72rem, 1.25vw, 0.94rem);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.projectImageWrap {
+  position: relative;
+  width: min(100%, 305px);
+  height: clamp(2.5rem, 4.9vw, 4.6rem);
+  border: 1px solid #abc0b2;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #eef5f0;
+}
+
+.projectImage {
+  object-fit: cover;
+}
+
+.note {
+  margin: clamp(0.58rem, 1.1vw, 0.95rem) auto 0;
+  max-width: 76%;
+  text-align: center;
+  font-size: clamp(0.58rem, 1.03vw, 0.78rem);
+  color: #4b6a59;
+  line-height: 1.4;
+}
+
+.footer {
+  margin-top: auto;
+  padding-top: clamp(0.7rem, 1.4vw, 1.1rem);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.55rem, 1vw, 0.95rem);
+  align-items: start;
+}
+
+.badgeColumn,
+.signatureColumn,
+.qrColumn {
+  text-align: center;
+}
+
+.badge {
+  width: clamp(3.8rem, 8vw, 5.8rem);
+  height: clamp(3.8rem, 8vw, 5.8rem);
+  margin: 0 auto;
+}
+
+.badge svg {
+  width: 100%;
+  height: 100%;
+  stroke: #1f3d2b;
+  fill: rgba(95, 149, 116, 0.16);
+  stroke-width: 4;
+}
+
+.badgeText {
+  margin: 0.33rem 0 0;
+  color: #2e4e3d;
+  font-size: clamp(0.58rem, 1.02vw, 0.76rem);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.signatureName {
+  margin: 0.3rem 0 0.18rem;
+  color: #214231;
+  font-size: clamp(0.76rem, 1.35vw, 1rem);
+  font-weight: 600;
+}
+
+.signatureLine {
+  width: min(180px, 70%);
+  max-width: 100%;
+  margin: 0 auto 0.3rem;
+  border-bottom: 2px solid #6e8c7a;
+}
+
+.signatureLabel {
+  margin: 0;
+  color: #4b6a59;
+  font-size: clamp(0.54rem, 0.94vw, 0.7rem);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.signatureSubLabel {
+  margin: 0.12rem 0 0;
+  color: #2b4a39;
+  font-size: clamp(0.58rem, 0.98vw, 0.74rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.qrWrap {
+  width: clamp(4.8rem, 9.6vw, 7.95rem);
+  height: clamp(4.8rem, 9.6vw, 7.95rem);
+  margin: 0 auto;
+  border: 1px solid #a6bcae;
+  border-radius: 8px;
+  background: #f8fcf8;
+  display: grid;
+  place-items: center;
+  padding: 2px;
+}
+
+.qrText {
+  margin: 0.28rem 0 0;
+  color: #2d4d3c;
+  font-size: clamp(0.56rem, 1vw, 0.74rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.qrSubText {
+  margin: 0.11rem 0 0;
+  color: #557464;
+  font-size: clamp(0.5rem, 0.85vw, 0.64rem);
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 14px 10px;
+  }
+
+  .certificateShell {
+    aspect-ratio: auto;
+    border-width: 6px;
+    padding: 10px;
+  }
+
+  .innerFrame {
+    padding: 0.85rem;
+  }
+
+  .row {
+    grid-template-columns: 2.4rem 1fr;
+    grid-template-rows: auto auto;
+    gap: 0.5rem 0.75rem;
+  }
+
+  .icon {
+    grid-row: span 2;
+  }
+
+  .value {
+    grid-column: 2;
+  }
+
+  .note {
+    max-width: 100%;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+    margin-top: 0.8rem;
+    padding-top: 0.8rem;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  :global(html),
+  :global(body) {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+  }
+
+  .page {
+    min-height: auto;
+    display: block;
+    padding: 0;
+    background: #fff;
+  }
+
+  .certificateShell {
+    width: 100%;
+    max-width: 210mm;
+    aspect-ratio: auto;
+    margin: 0 auto;
+    border-width: 6px;
+    border-radius: 0;
+    box-shadow: none;
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
+  .innerFrame {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+}
